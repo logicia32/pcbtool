@@ -34,11 +34,13 @@ print(f"配線 {result.routed}/{result.routed+result.remaining}  DRC {len(result
 # → python -m pcbtool.gui open amp.pcb.json で GUI 確認
 ```
 
-ライブラリ ("DIP-14"/"R0805"/...) は **`std_library()` の 47 種** が同梱。
+ライブラリ ("DIP-14"/"R0805"/...) は **`std_library()` の 54 種（フットプリント）** が同梱（回路図シンボルは別途 `chips.py` の `ChipModel` などで持つ）。
 書き換えたい場合は `c.build(library=自前のLibrary)`。`tools/make_footprints.py`
 で自前ライブラリを生成できる（シルク・Pin1 マーカー・REF/型番テキスト付き）。
 
-実例: `examples/circuit_as_code.py` を実行すると LM324 アンプ回路の PCB が出る。
+実例（どちらも LM324 アンプ回路の PCB を生成）:
+- `examples/circuit_as_code.py` … テキスト宣言 → `build` の最小例。
+- `examples/lm324_amp.py` … 素朴なおまかせ配置 → 手で配置調整 → rip-up の 3 段階（9/11 → 7/11 → 11/11）を並べて比較。
 
 ### 設計思想（Zenn 記事「Pythonで回路を書く」への回答）
 
@@ -93,7 +95,7 @@ python -m pcbtool.gui snapshot div.pcb.json --out b.png   # 画面なしで PNG 
 
 ```bash
 # データシート → 部品ライブラリ生成（ピン表+パッケージ spec から lib を生成）
-python -m pcbtool lib-build ne555.part.json --out parts.lib.json   # spec → lib
+python -m pcbtool lib-build examples/ne555.part.json --out parts.lib.json  # spec → lib
 python -m pcbtool lib-show  parts.lib.json                          # 生成物を確認
 
 # 回路図を組む（部品はライブラリのシンボルから配置）
@@ -167,6 +169,23 @@ python -m unittest discover -s tests -p "test_*.py"
 11. ⬜ 回路図の階層シート / アノテーション / バス展開
 12. ⬜ オートルートの高度化（リップアップ&リトライ / 斜め配線 / 銅箔ベタ連動）
 
+## いまの DRC でわかること（と、まだ見ないこと）
+
+build 時と `pcb-drc` が検査するのは、次の範囲です。
+
+- 最小線幅（`min_width`）
+- 異ネットの **Track どうし** のクリアランス（`clearance`）
+- 基板外形とのクリアランス（`edge_clearance`）
+- ベタ（pour）と他ネット導体のクリアランス（`pour_clearance`）
+- keepout 侵入（`keepout`）／最小ドリル径（`hole_size`）
+
+まだ見ていません（今後の課題）:
+
+- **Pad ↔ Track / Pad ↔ Pad** のクリアランス（現状の `clearance` は Track どうしのみ）
+- アニュラリング（`ANNULAR_RING` はルールとしては定義済みですが DRC は未実装）
+
+なので本ツールの「DRC 違反 0」は、**上記の範囲での 0** です。実基板に出す前は KiCad 等での確認をおすすめします。
+
 ## このツールの狙い（KiCad との違い）
 
 エディタ単体なら KiCad で十分。本ツールの目的は **スクリプトと人が同じ JSON 設計データを
@@ -178,3 +197,7 @@ python -m unittest discover -s tests -p "test_*.py"
 ## 参考
 
 - `ARCHITECTURE.md` … モジュール設計と規約（必読）
+
+## 小さな夢
+
+まだまだ中途半端なツールですが、いつか **回路図と PCB レイアウトを、チャットで対話しながら完成できる** — そんな道具にしたくて、少しずつ育てています。

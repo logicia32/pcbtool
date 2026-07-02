@@ -106,12 +106,22 @@ def _copper_layers(board: Board) -> list:
 
 
 def _pad_layers(inst, pad, copper):
+    cu = set(copper)
     if pad.layer == "multi":
-        return set(copper)
+        return cu
     if inst.side == "bottom":
         flip = {"top": "bottom", "bottom": "top"}
-        return {flip.get(pad.layer, pad.layer)}
-    return {pad.layer}
+        layers = {flip.get(pad.layer, pad.layer)}
+    else:
+        layers = {pad.layer}
+    usable = layers & cu
+    if not usable:
+        from ..core import ValidationError
+        raise ValidationError(
+            f"autoroute: 部品 {getattr(inst, 'designator', '?')} の端子が層 "
+            f"{sorted(layers)} を要求しますが、配線対象の銅箔層は {copper} です"
+            f"（例: 単層基板に裏面部品を置いた）。層構成を見直してください。")
+    return usable
 
 
 def autoroute(board: Board, *, width=None, clearance=None, grid=None,
