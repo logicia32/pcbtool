@@ -1,0 +1,133 @@
+{
+  "format": "pcbtool.schematic",
+  "version": 2,
+  "unit": "mil",
+  "grid": 2540000,
+  "sheet": {
+    "name": "Divider",
+    "size": "A4",
+    "width": 279400000,
+    "height": 215900000
+  },
+  "objects": [
+    {
+      "kind": "component",
+      "designator": "R1",
+      "libref": "RES",
+      "comment": "10k",
+      "footprint": "AXIAL0.3",
+      "at": [
+        25400000,
+        76200000
+      ],
+      "rotation": 0,
+      "mirror": false,
+      "pins": [
+        {
+          "kind": "pin",
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "at": [
+            0,
+            0
+          ],
+          "length": 2540000,
+          "rotation": 180
+        },
+        {
+          "kind": "pin",
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "at": [
+            7620000,
+            0
+          ],
+          "length": 2540000,
+          "rotation": 0
+        }
+      ],
+      "fields": {}
+    },
+    {
+      "kind": "component",
+      "designator": "R2",
+      "libref": "RES",
+      "comment": "10k",
+      "footprint": "AXIAL0.3",
+      "at": [
+        50800000,
+        76200000
+      ],
+      "rotation": 0,
+      "mirror": false,
+      "pins": [
+        {
+          "kind": "pin",
+          "number": "1",
+          "name": "",
+          "type": "passive",
+          "at": [
+            0,
+            0
+          ],
+          "length": 2540000,
+          "rotation": 180
+        },
+        {
+          "kind": "pin",
+          "number": "2",
+          "name": "",
+          "type": "passive",
+          "at": [
+            7620000,
+            0
+          ],
+          "length": 2540000,
+          "rotation": 0
+        }
+      ],
+      "fields": {}
+    },
+    {
+      "kind": "wire",
+      "points": [
+        [
+          35560000,
+          76200000
+        ],
+        [
+          48260000,
+          76200000
+        ]
+      ]
+    },
+    {
+      "kind": "power_port",
+      "net": "VCC",
+      "style": "bar",
+      "at": [
+        22860000,
+        76200000
+      ]
+    },
+    {
+      "kind": "power_port",
+      "net": "GND",
+      "style": "bar",
+      "at": [
+        60960000,
+        76200000
+      ]
+    },
+    {
+      "kind": "net_label",
+      "text": "OUT",
+      "at": [
+        35560000,
+        76200000
+      ]
+    }
+  ]
+}

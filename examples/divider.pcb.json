@@ -1,0 +1,4076 @@
+{
+  "format": "pcbtool.pcb",
+  "version": 1,
+  "name": "Divider PCB",
+  "unit": "mil",
+  "grid": 635000,
+  "visible_grid_fine": 0,
+  "visible_grid_coarse": 2540000,
+  "grid_style": "lines",
+  "outline_width": 254000,
+  "stack": {
+    "layers": [
+      {
+        "name": "top",
+        "type": "copper",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "bottom",
+        "type": "copper",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "top_silk",
+        "type": "silk",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "bottom_silk",
+        "type": "silk",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "top_mask",
+        "type": "mask",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "bottom_mask",
+        "type": "mask",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "top_paste",
+        "type": "paste",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "bottom_paste",
+        "type": "paste",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "keepout",
+        "type": "keepout",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "multi",
+        "type": "multi",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "mech1",
+        "type": "mechanical",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "mech2",
+        "type": "mechanical",
+        "copper_thickness": 35000,
+        "enabled": true
+      },
+      {
+        "name": "mech3",
+        "type": "mechanical",
+        "copper_thickness": 35000,
+        "enabled": true
+      }
+    ]
+  },
+  "rules": [
+    {
+      "kind": "clearance",
+      "min": 254000,
+      "max": 0,
+      "preferred": 0,
+      "scope": "all"
+    },
+    {
+      "kind": "width",
+      "min": 203200,
+      "max": 1270000,
+      "preferred": 254000,
+      "scope": "all"
+    },
+    {
+      "kind": "hole_size",
+      "min": 304800,
+      "max": 0,
+      "preferred": 0,
+      "scope": "all"
+    },
+    {
+      "kind": "annular_ring",
+      "min": 127000,
+      "max": 0,
+      "preferred": 0,
+      "scope": "all"
+    }
+  ],
+  "net_classes": [],
+  "outline": [],
+  "objects": [
+    {
+      "kind": "component",
+      "designator": "R1",
+      "footprint": "AXIAL0.3",
+      "at": [
+        12700000,
+        12700000
+      ],
+      "rotation": 0,
+      "side": "top",
+      "pads": [
+        {
+          "kind": "pad",
+          "name": "1",
+          "at": [
+            0,
+            0
+          ],
+          "size": [
+            1524000,
+            1524000
+          ],
+          "shape": "round",
+          "hole": 812800,
+          "layer": "multi",
+          "rotation": 0,
+          "net": "VCC",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "2",
+          "at": [
+            7620000,
+            0
+          ],
+          "size": [
+            1524000,
+            1524000
+          ],
+          "shape": "round",
+          "hole": 812800,
+          "layer": "multi",
+          "rotation": 0,
+          "net": "OUT",
+          "plated": true
+        }
+      ],
+      "silk": [],
+      "value": ""
+    },
+    {
+      "kind": "component",
+      "designator": "R2",
+      "footprint": "AXIAL0.3",
+      "at": [
+        25400000,
+        12700000
+      ],
+      "rotation": 0,
+      "side": "top",
+      "pads": [
+        {
+          "kind": "pad",
+          "name": "1",
+          "at": [
+            0,
+            0
+          ],
+          "size": [
+            1524000,
+            1524000
+          ],
+          "shape": "round",
+          "hole": 812800,
+          "layer": "multi",
+          "rotation": 0,
+          "net": "OUT",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "2",
+          "at": [
+            7620000,
+            0
+          ],
+          "size": [
+            1524000,
+            1524000
+          ],
+          "shape": "round",
+          "hole": 812800,
+          "layer": "multi",
+          "rotation": 0,
+          "net": "GND",
+          "plated": true
+        }
+      ],
+      "silk": [],
+      "value": ""
+    },
+    {
+      "kind": "track",
+      "start": [
+        20320000,
+        12700000
+      ],
+      "end": [
+        25400000,
+        12700000
+      ],
+      "width": 254000,
+      "layer": "bottom",
+      "net": "OUT"
+    },
+    {
+      "kind": "component",
+      "designator": "U1",
+      "footprint": "BGA-100",
+      "at": [
+        28497053,
+        25072494
+      ],
+      "rotation": 0,
+      "side": "top",
+      "pads": [
+        {
+          "kind": "pad",
+          "name": "A1",
+          "at": [
+            -3600000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A2",
+          "at": [
+            -2800000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A3",
+          "at": [
+            -2000000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A4",
+          "at": [
+            -1200000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A5",
+          "at": [
+            -400000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A6",
+          "at": [
+            400000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A7",
+          "at": [
+            1200000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A8",
+          "at": [
+            2000000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A9",
+          "at": [
+            2800000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A10",
+          "at": [
+            3600000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B1",
+          "at": [
+            -3600000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B2",
+          "at": [
+            -2800000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B3",
+          "at": [
+            -2000000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B4",
+          "at": [
+            -1200000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B5",
+          "at": [
+            -400000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B6",
+          "at": [
+            400000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B7",
+          "at": [
+            1200000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B8",
+          "at": [
+            2000000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B9",
+          "at": [
+            2800000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B10",
+          "at": [
+            3600000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C1",
+          "at": [
+            -3600000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C2",
+          "at": [
+            -2800000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C3",
+          "at": [
+            -2000000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C4",
+          "at": [
+            -1200000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C5",
+          "at": [
+            -400000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C6",
+          "at": [
+            400000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C7",
+          "at": [
+            1200000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C8",
+          "at": [
+            2000000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C9",
+          "at": [
+            2800000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C10",
+          "at": [
+            3600000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D1",
+          "at": [
+            -3600000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D2",
+          "at": [
+            -2800000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D3",
+          "at": [
+            -2000000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D4",
+          "at": [
+            -1200000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D5",
+          "at": [
+            -400000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D6",
+          "at": [
+            400000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D7",
+          "at": [
+            1200000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D8",
+          "at": [
+            2000000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D9",
+          "at": [
+            2800000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D10",
+          "at": [
+            3600000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E1",
+          "at": [
+            -3600000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E2",
+          "at": [
+            -2800000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E3",
+          "at": [
+            -2000000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E4",
+          "at": [
+            -1200000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E5",
+          "at": [
+            -400000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E6",
+          "at": [
+            400000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E7",
+          "at": [
+            1200000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E8",
+          "at": [
+            2000000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E9",
+          "at": [
+            2800000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E10",
+          "at": [
+            3600000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F1",
+          "at": [
+            -3600000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F2",
+          "at": [
+            -2800000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F3",
+          "at": [
+            -2000000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F4",
+          "at": [
+            -1200000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F5",
+          "at": [
+            -400000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F6",
+          "at": [
+            400000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F7",
+          "at": [
+            1200000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F8",
+          "at": [
+            2000000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F9",
+          "at": [
+            2800000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F10",
+          "at": [
+            3600000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G1",
+          "at": [
+            -3600000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G2",
+          "at": [
+            -2800000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G3",
+          "at": [
+            -2000000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G4",
+          "at": [
+            -1200000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G5",
+          "at": [
+            -400000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G6",
+          "at": [
+            400000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G7",
+          "at": [
+            1200000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G8",
+          "at": [
+            2000000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G9",
+          "at": [
+            2800000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G10",
+          "at": [
+            3600000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H1",
+          "at": [
+            -3600000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H2",
+          "at": [
+            -2800000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H3",
+          "at": [
+            -2000000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H4",
+          "at": [
+            -1200000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H5",
+          "at": [
+            -400000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H6",
+          "at": [
+            400000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H7",
+          "at": [
+            1200000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H8",
+          "at": [
+            2000000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H9",
+          "at": [
+            2800000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H10",
+          "at": [
+            3600000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J1",
+          "at": [
+            -3600000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J2",
+          "at": [
+            -2800000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J3",
+          "at": [
+            -2000000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J4",
+          "at": [
+            -1200000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J5",
+          "at": [
+            -400000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J6",
+          "at": [
+            400000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J7",
+          "at": [
+            1200000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J8",
+          "at": [
+            2000000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J9",
+          "at": [
+            2800000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J10",
+          "at": [
+            3600000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K1",
+          "at": [
+            -3600000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K2",
+          "at": [
+            -2800000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K3",
+          "at": [
+            -2000000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K4",
+          "at": [
+            -1200000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K5",
+          "at": [
+            -400000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K6",
+          "at": [
+            400000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K7",
+          "at": [
+            1200000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K8",
+          "at": [
+            2000000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K9",
+          "at": [
+            2800000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K10",
+          "at": [
+            3600000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        }
+      ],
+      "silk": [
+        {
+          "kind": "track",
+          "start": [
+            -4300000,
+            -4300000
+          ],
+          "end": [
+            4300000,
+            -4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "track",
+          "start": [
+            4300000,
+            -4300000
+          ],
+          "end": [
+            4300000,
+            4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "track",
+          "start": [
+            4300000,
+            4300000
+          ],
+          "end": [
+            -4300000,
+            4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "track",
+          "start": [
+            -4300000,
+            4300000
+          ],
+          "end": [
+            -4300000,
+            -4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "arc",
+          "center": [
+            -4600000,
+            4600000
+          ],
+          "radius": 200000,
+          "start_angle": 0.0,
+          "end_angle": 360.0,
+          "width": 152400,
+          "layer": "top_silk"
+        },
+        {
+          "kind": "text",
+          "text": "{REF}",
+          "at": [
+            0,
+            6586000
+          ],
+          "height": 1016000,
+          "layer": "top_silk",
+          "rotation": 0
+        },
+        {
+          "kind": "text",
+          "text": "{VAL}",
+          "at": [
+            0,
+            -6586000
+          ],
+          "height": 1016000,
+          "layer": "top_silk",
+          "rotation": 0
+        }
+      ],
+      "value": ""
+    },
+    {
+      "kind": "component",
+      "designator": "U2",
+      "footprint": "BGA-100",
+      "at": [
+        17191282,
+        21599123
+      ],
+      "rotation": 0,
+      "side": "top",
+      "pads": [
+        {
+          "kind": "pad",
+          "name": "A1",
+          "at": [
+            -3600000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A2",
+          "at": [
+            -2800000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A3",
+          "at": [
+            -2000000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A4",
+          "at": [
+            -1200000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A5",
+          "at": [
+            -400000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A6",
+          "at": [
+            400000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A7",
+          "at": [
+            1200000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A8",
+          "at": [
+            2000000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A9",
+          "at": [
+            2800000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "A10",
+          "at": [
+            3600000,
+            3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B1",
+          "at": [
+            -3600000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B2",
+          "at": [
+            -2800000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B3",
+          "at": [
+            -2000000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B4",
+          "at": [
+            -1200000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B5",
+          "at": [
+            -400000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B6",
+          "at": [
+            400000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B7",
+          "at": [
+            1200000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B8",
+          "at": [
+            2000000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B9",
+          "at": [
+            2800000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "B10",
+          "at": [
+            3600000,
+            2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C1",
+          "at": [
+            -3600000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C2",
+          "at": [
+            -2800000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C3",
+          "at": [
+            -2000000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C4",
+          "at": [
+            -1200000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C5",
+          "at": [
+            -400000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C6",
+          "at": [
+            400000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C7",
+          "at": [
+            1200000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C8",
+          "at": [
+            2000000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C9",
+          "at": [
+            2800000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "C10",
+          "at": [
+            3600000,
+            2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D1",
+          "at": [
+            -3600000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D2",
+          "at": [
+            -2800000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D3",
+          "at": [
+            -2000000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D4",
+          "at": [
+            -1200000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D5",
+          "at": [
+            -400000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D6",
+          "at": [
+            400000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D7",
+          "at": [
+            1200000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D8",
+          "at": [
+            2000000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D9",
+          "at": [
+            2800000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "D10",
+          "at": [
+            3600000,
+            1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E1",
+          "at": [
+            -3600000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E2",
+          "at": [
+            -2800000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E3",
+          "at": [
+            -2000000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E4",
+          "at": [
+            -1200000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E5",
+          "at": [
+            -400000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E6",
+          "at": [
+            400000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E7",
+          "at": [
+            1200000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E8",
+          "at": [
+            2000000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E9",
+          "at": [
+            2800000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "E10",
+          "at": [
+            3600000,
+            400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F1",
+          "at": [
+            -3600000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F2",
+          "at": [
+            -2800000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F3",
+          "at": [
+            -2000000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F4",
+          "at": [
+            -1200000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F5",
+          "at": [
+            -400000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F6",
+          "at": [
+            400000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F7",
+          "at": [
+            1200000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F8",
+          "at": [
+            2000000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F9",
+          "at": [
+            2800000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "F10",
+          "at": [
+            3600000,
+            -400000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G1",
+          "at": [
+            -3600000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G2",
+          "at": [
+            -2800000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G3",
+          "at": [
+            -2000000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G4",
+          "at": [
+            -1200000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G5",
+          "at": [
+            -400000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G6",
+          "at": [
+            400000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G7",
+          "at": [
+            1200000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G8",
+          "at": [
+            2000000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G9",
+          "at": [
+            2800000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "G10",
+          "at": [
+            3600000,
+            -1200000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H1",
+          "at": [
+            -3600000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H2",
+          "at": [
+            -2800000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H3",
+          "at": [
+            -2000000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H4",
+          "at": [
+            -1200000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H5",
+          "at": [
+            -400000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H6",
+          "at": [
+            400000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H7",
+          "at": [
+            1200000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H8",
+          "at": [
+            2000000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H9",
+          "at": [
+            2800000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "H10",
+          "at": [
+            3600000,
+            -2000000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J1",
+          "at": [
+            -3600000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J2",
+          "at": [
+            -2800000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J3",
+          "at": [
+            -2000000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J4",
+          "at": [
+            -1200000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J5",
+          "at": [
+            -400000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J6",
+          "at": [
+            400000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J7",
+          "at": [
+            1200000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J8",
+          "at": [
+            2000000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J9",
+          "at": [
+            2800000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "J10",
+          "at": [
+            3600000,
+            -2800000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K1",
+          "at": [
+            -3600000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K2",
+          "at": [
+            -2800000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K3",
+          "at": [
+            -2000000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K4",
+          "at": [
+            -1200000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K5",
+          "at": [
+            -400000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K6",
+          "at": [
+            400000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K7",
+          "at": [
+            1200000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K8",
+          "at": [
+            2000000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K9",
+          "at": [
+            2800000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        },
+        {
+          "kind": "pad",
+          "name": "K10",
+          "at": [
+            3600000,
+            -3600000
+          ],
+          "size": [
+            400000,
+            400000
+          ],
+          "shape": "round",
+          "hole": 0,
+          "layer": "top",
+          "rotation": 0,
+          "net": "",
+          "plated": true
+        }
+      ],
+      "silk": [
+        {
+          "kind": "track",
+          "start": [
+            -4300000,
+            -4300000
+          ],
+          "end": [
+            4300000,
+            -4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "track",
+          "start": [
+            4300000,
+            -4300000
+          ],
+          "end": [
+            4300000,
+            4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "track",
+          "start": [
+            4300000,
+            4300000
+          ],
+          "end": [
+            -4300000,
+            4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "track",
+          "start": [
+            -4300000,
+            4300000
+          ],
+          "end": [
+            -4300000,
+            -4300000
+          ],
+          "width": 152400,
+          "layer": "top_silk",
+          "net": ""
+        },
+        {
+          "kind": "arc",
+          "center": [
+            -4600000,
+            4600000
+          ],
+          "radius": 200000,
+          "start_angle": 0.0,
+          "end_angle": 360.0,
+          "width": 152400,
+          "layer": "top_silk"
+        },
+        {
+          "kind": "text",
+          "text": "{REF}",
+          "at": [
+            0,
+            6586000
+          ],
+          "height": 1016000,
+          "layer": "top_silk",
+          "rotation": 0
+        },
+        {
+          "kind": "text",
+          "text": "{VAL}",
+          "at": [
+            0,
+            -6586000
+          ],
+          "height": 1016000,
+          "layer": "top_silk",
+          "rotation": 0
+        }
+      ],
+      "value": ""
+    },
+    {
+      "kind": "polygon",
+      "outline": [
+        [
+          8890000,
+          27940000
+        ],
+        [
+          5080000,
+          21590000
+        ],
+        [
+          10160000,
+          19685000
+        ]
+      ],
+      "layer": "keepout",
+      "net": "",
+      "holes": [],
+      "closed": false
+    }
+  ]
+}

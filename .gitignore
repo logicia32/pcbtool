@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# test / tool caches
+.pytest_cache/
+.pcbtool/
+.pcbtool_history/
+
+# 開発用スクラッチ（公開対象外）
+workspace/
+
+# データシート→部品変換ヘルパ（外部 CLI 依存のため同梱しない）
+tools/datasheet_to_chip.py
+
+# 生成物（examples を実行すれば再生成される）
+*.png
+*.zip
+examples/lm324_amp.pcb.json
+examples/demo_board.pcb.json
+examples/demo_led.pcb.json
+examples/demo_led.history.jsonl
+examples/ftdi_dsub.pcb.json
+examples/footprints.lib.json

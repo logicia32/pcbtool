@@ -1,0 +1,4 @@
+# コア（宣言 → 配置 → 自動配線 → DRC → PNG レンダリング）
+Pillow>=9
+# デスクトップ GUI（任意。基板エディタ python -m pcbtool.gui を使う場合のみ）
+PySide6>=6.5
